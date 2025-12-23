@@ -1,0 +1,9 @@
+{
+  "name": "豪豐科技巡檢系統",
+  "description": "Intelligent patrol system with AI meter reading, geolocation check-in, and PDF reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
